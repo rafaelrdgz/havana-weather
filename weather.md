@@ -43630,3 +43630,19 @@ _Source: Open-Meteo API_
 
 ---
 
+**2026-12-05 15:00 — Alamar, Havana (Cuba)**
+
+⛈️ Thunderstorm
+
+Now: 28.2 °C (measured at 15:00)
+
+Max/Min today: 30.5 °C / 24.0 °C
+
+Precipitation (today): 1.3 mm
+
+Wind speed: 18.6 km/h
+
+_Source: Open-Meteo API_
+
+---
+
